@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "مصمّم الجدول المدرسي",
+  "short_name": "الجدول المدرسي",
+  "description": "تصميم الجدول المدرسي وتوزيع الحصص والانتظار والإشراف والطباعة",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f4fb",
+  "theme_color": "#26306b",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+تفعيل المساعد الذكي (Gemini) على Netlify
+
+1) أنشئ مفتاحًا من https://aistudio.google.com/apikey
+2) في Netlify: Site configuration ← Environment variables ← Add a variable
+   الاسم: GEMINI_API_KEY      القيمة: مفتاحك
+   (اختياري) GEMINI_MODEL = gemini-2.5-flash
+3) أعد نشر الموقع (Deploys ← Trigger deploy) ليقرأ المتغير.
+4) افتح التطبيق ← المساعد الذكي ← فعّل خيار Gemini. إن تعذّر الاتصال يعرض التطبيق إجابة المساعد المحلي تلقائيًا.
+
+ملاحظات:
+- لا تضع المفتاح داخل ملف HTML أبدًا.
+- يُرسل التطبيق إلى Gemini سؤالك وملخص الجدول (أسماء المعلمين وتوزيع الحصص)، فأبلغ المعنيين بذلك.
+- الدالة متاحة لأي زائر لرابط موقعك؛ حدّد سقف استهلاك في حساب Google AI Studio لتجنب الاستخدام غير المقصود.
